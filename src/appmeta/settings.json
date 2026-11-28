@@ -1,0 +1,25 @@
+{
+  "format_version": 1,
+  "version": 1,
+  "fields": {
+    "stop_1": {
+      "label": "Stop 1",
+      "type": "string",
+      "default": "Steintor",
+      "max_length": 64
+    },
+    "stop_2": {
+      "label": "Stop 2 (optional)",
+      "type": "string",
+      "default": "Doberaner Platz",
+      "max_length": 64
+    },
+    "refresh_sec": {
+      "label": "Refresh interval (sec)",
+      "type": "integer",
+      "default": 30,
+      "min": 15,
+      "max": 120
+    }
+  }
+}
