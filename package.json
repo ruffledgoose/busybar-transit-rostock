@@ -1,7 +1,7 @@
 {
   "name": "transit-rostock",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Live public transit departure monitor for Rostock for the BUSY Bar",
   "author": "maikerdmann",
   "type": "module",
